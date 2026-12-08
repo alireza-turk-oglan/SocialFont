@@ -90,7 +90,7 @@
 
 <br>
 
-1. Chrome را باز کنید و به آدرس `chrome://extensions` بروید.
+1. مرورگر Chrome را باز کنید و به آدرس `chrome://extensions` بروید.
 2. گزینه **Developer mode** را روشن کنید.
 3. روی **Load unpacked** کلیک کنید.
 4. پوشه SocialFont را انتخاب کنید.
@@ -102,7 +102,7 @@
 
 <br>
 
-1. Edge را باز کنید و به آدرس `edge://extensions` بروید.
+1. مرورگر Edge را باز کنید و به آدرس `edge://extensions` بروید.
 2. گزینه **Developer mode** را روشن کنید.
 3. روی **Load unpacked** کلیک کنید.
 4. پوشه SocialFont را انتخاب کنید.
@@ -114,7 +114,7 @@
 
 <br>
 
-1. Brave را باز کنید و به آدرس `brave://extensions` بروید.
+1. مرورگر Brave را باز کنید و به آدرس `brave://extensions` بروید.
 2. گزینه **Developer mode** را روشن کنید.
 3. روی **Load unpacked** کلیک کنید.
 4. پوشه SocialFont را انتخاب کنید.
