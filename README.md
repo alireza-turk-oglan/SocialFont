@@ -29,12 +29,13 @@
 - [درباره پروژه](#-درباره-پروژه)
 - [امکانات](#-امکانات)
 - [وب‌سایت‌های پشتیبانی‌شده](#-وبسایتهای-پشتیبانیشده)
+- [دانلود](#-دانلود)
 - [نصب](#-نصب)
 - [بعد از نصب](#-بعد-از-نصب)
 - [به‌روزرسانی](#-بهروزرسانی)
 - [پرسش‌های متداول](#-پرسشهای-متداول)
-- [مشارکت](#-مشارکت-در-توسعه)
-- [سلب مسئولیت](#️-سلب-مسئولیت)
+- [مشارکت در توسعه](#-مشارکت-در-توسعه)
+- [ارتباط با من](#-ارتباط-با-من)
 
 ---
 
@@ -137,12 +138,20 @@
 
 <details>
 <summary>آیا با بستن مرورگر افزونه حذف می‌شود؟</summary>
-⟵> خیر، افزونه باقی می‌ماند؛ اما باید پوشه اصلی آن را در همان محل نگه دارید.
+
+<br>
+
+خیر، افزونه باقی می‌ماند؛ اما باید پوشه اصلی آن را در همان محل نگه دارید.
+
 </details>
 
 <details>
 <summary>چرا تغییرات نمایش داده نمی‌شوند؟</summary>
-⟵> مطمئن شوید افزونه فعال است، سپس صفحه وب‌سایت را Refresh کنید. اگر فایل‌ها را تغییر داده‌اید، افزونه را هم در `chrome://extensions` ریلود کنید.
+
+<br>
+
+مطمئن شوید افزونه فعال است، سپس صفحه وب‌سایت را Refresh کنید. اگر فایل‌ها را تغییر داده‌اید، افزونه را هم در `chrome://extensions` ریلود کنید.
+
 </details>
 
 ---
@@ -154,6 +163,23 @@
 - ثبت مشکل یا پیشنهاد در بخش [Issues](https://github.com/alireza-turk-oglan/SocialFont/issues)
 - ارسال تغییرات از طریق Pull Request
 
+## 📬 ارتباط با من
+
+<table>
+  <tr>
+    <td>
+      <a href="https://instagram.com/alirezahosseinzadeh__" target="_blank">
+        <img src="https://raw.githubusercontent.com/alireza-turk-oglan/alireza-turk-oglan/refs/heads/main/assets/instagram.svg" width="48" height="48" alt="Instagram">
+      </a>
+    </td>
+    <td>
+      <a href="https://t.me/AlirezaHosseinzade" target="_blank">
+        <img src="https://raw.githubusercontent.com/alireza-turk-oglan/alireza-turk-oglan/refs/heads/main/assets/telegram01.svg" width="48" height="48" alt="Telegram">
+      </a>
+    </td>
+  </tr>
+</table>
+
 </div>
 
 ---
@@ -163,5 +189,9 @@
 ساخته‌شده با ❤️ برای تجربه‌ای بهتر در وب
 
 **SocialFont**
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=alireza-turk-oglan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
 </div>
