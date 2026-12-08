@@ -1,0 +1,3 @@
+/** @format */
+
+startIosEmoji({ text: true });

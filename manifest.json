@@ -1,0 +1,62 @@
+{
+    "manifest_version": 3,
+    "name": "Persian Font & iOS Emoji",
+    "version": "1.0.0",
+    "description": "Vazirmatn font & iOS emojis for WhatsApp , YouTube , Instagram",
+    "content_scripts": [
+        {
+            "matches": [
+                "https://www.instagram.com/*"
+            ],
+            "css": [
+                "shared/emoji-font.css"
+            ],
+            "js": [
+                "shared/emoji-core.js",
+                "sites/instagram.js"
+            ],
+            "run_at": "document_idle",
+            "all_frames": true
+        },
+        {
+            "matches": [
+                "https://web.whatsapp.com/*"
+            ],
+            "css": [
+                "sites/whatsapp.css"
+            ],
+            "run_at": "document_start"
+        },
+        {
+            "matches": [
+                "https://www.youtube.com/*"
+            ],
+            "css": [
+                "shared/emoji-font.css",
+                "sites/youtube.css"
+            ],
+            "run_at": "document_start"
+        },
+        {
+            "matches": [
+                "https://www.youtube.com/*"
+            ],
+            "js": [
+                "shared/emoji-core.js",
+                "sites/youtube.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "fonts/*"
+            ],
+            "matches": [
+                "https://www.instagram.com/*",
+                "https://www.youtube.com/*"
+            ]
+        }
+    ]
+}

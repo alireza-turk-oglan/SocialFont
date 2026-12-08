@@ -1,0 +1,39 @@
+/** @format */
+
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap");
+
+/* متن کامنت‌ها (و ریپلای‌ها) */
+ytd-comment-view-model #content-text,
+ytd-comment-view-model #content-text *,
+ytd-comment-view-model yt-attributed-string,
+ytd-comment-view-model yt-attributed-string * {
+  font-family: "iOSEmoji", "Vazirmatn", sans-serif !important;
+}
+
+/* کپشن (توضیحات) ویدیو */
+ytd-watch-metadata ytd-text-inline-expander,
+ytd-watch-metadata ytd-text-inline-expander #expanded,
+ytd-watch-metadata ytd-text-inline-expander #snippet,
+ytd-watch-metadata ytd-text-inline-expander yt-attributed-string,
+ytd-watch-metadata ytd-text-inline-expander yt-attributed-string *,
+ytd-watch-metadata ytd-text-inline-expander .ytAttributedStringHost,
+ytd-watch-metadata ytd-text-inline-expander .ytAttributedStringHost * {
+  font-family: "iOSEmoji", "Vazirmatn", sans-serif !important;
+}
+
+/* تاریخ و هشتگ‌های زیر عنوان ویدیو */
+ytd-watch-info-text,
+ytd-watch-info-text #info,
+ytd-watch-info-text yt-formatted-string,
+ytd-watch-info-text yt-formatted-string *,
+ytd-watch-info-text a {
+  font-family: "iOSEmoji", "Vazirmatn", sans-serif !important;
+}
+
+/* عنوان ویدیوهای پیشنهادی / لیست‌ها */
+.ytLockupMetadataViewModelHeadingReset,
+.ytLockupMetadataViewModelTitle,
+.ytLockupMetadataViewModelTitle .ytAttributedStringHost,
+.ytLockupMetadataViewModelTitle .ytAttributedStringHost * {
+  font-family: "iOSEmoji", "Vazirmatn", sans-serif !important;
+}
