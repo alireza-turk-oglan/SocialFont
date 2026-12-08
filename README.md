@@ -12,7 +12,7 @@
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://web.whatsapp.com/)
 
-![Chrome](https://img.shields.io/badge/Chrome-supported-4285F4?logo=googlechrome&logoColor=white) ![Edge](https://img.shields.io/badge/Edge-supported-0078D7?logo=microsoftedge&logoColor=white) ![Brave](https://img.shields.io/badge/Brave-supported-FB542B?logo=brave&logoColor=white) ![Manifest](https://img.shields.io/badge/Manifest-V3-blue)
+![Chrome](https://img.shields.io/badge/Chrome-supported-4285F4?logo=googlechrome&logoColor=white) ![Edge](https://img.shields.io/badge/Edge-supported-0078D7?logo=microsoftedge&logoColor=white) ![Brave](https://img.shields.io/badge/Brave-supported-FB542B?logo=brave&logoColor=white) ![Manifest](https://img.shields.io/badge/Manifest-V3-blue) <img src="https://komarev.com/ghpvc/?username=alireza-turk-oglan-SocialFont&label=Repo%20views&color=0e75b6&style=flat" alt="Repo views" />
 
 <br>
 
@@ -191,7 +191,5 @@
 **SocialFont**
 
 <br>
-
-<img src="https://komarev.com/ghpvc/?username=alireza-turk-oglan-SocialFont&label=Repo%20views&color=0e75b6&style=flat" alt="Repo views" />
 
 </div>
