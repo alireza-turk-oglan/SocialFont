@@ -168,11 +168,6 @@
 <table>
   <tr>
     <td>
-      <a href="https://instagram.com/alirezahosseinzadeh__" target="_blank">
-        <img src="https://raw.githubusercontent.com/alireza-turk-oglan/alireza-turk-oglan/refs/heads/main/assets/instagram.svg" width="48" height="48" alt="Instagram">
-      </a>
-    </td>
-    <td>
       <a href="https://t.me/AlirezaHosseinzade" target="_blank">
         <img src="https://raw.githubusercontent.com/alireza-turk-oglan/alireza-turk-oglan/refs/heads/main/assets/telegram01.svg" width="48" height="48" alt="Telegram">
       </a>
