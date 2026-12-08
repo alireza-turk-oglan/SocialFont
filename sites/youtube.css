@@ -37,3 +37,13 @@ ytd-watch-info-text a {
 .ytLockupMetadataViewModelTitle .ytAttributedStringHost * {
   font-family: "iOSEmoji", "Vazirmatn", sans-serif !important;
 }
+
+/* اعلان‌ها (زنگوله) */
+ytd-notification-renderer .message,
+ytd-notification-renderer .message *,
+ytd-notification-renderer .title,
+ytd-notification-renderer .title *,
+ytd-notification-renderer .metadata,
+ytd-notification-renderer .metadata * {
+  font-family: "iOSEmoji", "Vazirmatn", sans-serif !important;
+}
