@@ -154,10 +154,6 @@
 - ثبت مشکل یا پیشنهاد در بخش [Issues](https://github.com/alireza-turk-oglan/SocialFont/issues)
 - ارسال تغییرات از طریق Pull Request
 
-## ⚖️ سلب مسئولیت
-
-SocialFont یک پروژه مستقل و غیررسمی است و هیچ‌گونه وابستگی، همکاری یا تأیید رسمی از سوی Instagram، YouTube، WhatsApp، Meta یا Google ندارد. نام و نشان تجاری این سرویس‌ها متعلق به صاحبان آن‌ها است.
-
 </div>
 
 ---
