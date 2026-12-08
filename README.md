@@ -85,7 +85,7 @@
 
 ### مرحله دوم: نصب در مرورگر
 
-<details>
+<details dir="rtl">
 <summary>🟢 Google Chrome</summary>
 
 <br>
@@ -97,7 +97,7 @@
 
 </details>
 
-<details>
+<details dir="rtl">
 <summary>🔵 Microsoft Edge</summary>
 
 <br>
@@ -109,7 +109,7 @@
 
 </details>
 
-<details>
+<details dir="rtl">
 <summary>🟠 Brave</summary>
 
 <br>
